@@ -29,6 +29,3 @@ Compile example:
 g++ -std=gnu++17 Arrays/reverse_array.cpp -O2 -o reverse && ./reverse
 ```
 
-Notes:
-- This is a representative set of solved problems from the provided assignment PDF.
-- You can add more files following the same template. Pull requests welcome! 🙂
