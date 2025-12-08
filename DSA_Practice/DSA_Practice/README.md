@@ -18,14 +18,4 @@ Structure:
 - Graphs/
 - Misc/
 
-Each file contains:
-- Problem statement (in comments)
-- Brute-force and optimized solutions (where applicable)
-- Time & Space complexity
-- Example main() to compile and run quickly
-
-Compile example:
-```bash
-g++ -std=gnu++17 Arrays/reverse_array.cpp -O2 -o reverse && ./reverse
-```
 
